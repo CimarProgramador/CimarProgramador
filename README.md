@@ -1,16 +1,27 @@
-## Hi there 👋
+# Eu sou o Cimar 👋
 
-<!--
-**CimarProgramador/CimarProgramador** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Front-End em constante atualização  <br>
+📌 Curto muito tecnologia e inovação  <br>
+📚 Sempre aprendendo e explorando novas tecnologias<br>
+🔝 Procurando desenvolver soluções simples e eficientes<br>
+⤴️ Atualmente explorando projetos em **Inteligência Artificial** e **Open Source**<br>
 
-Here are some ideas to get you started:
+## Tecnologias
+- HTML | CSS | JavaScript |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="left" alt="Coding" width="400" src="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fmedia1.tenor.com%2Fimages%2F0c34272909ee2a4db5606a014082312b%2Ftenor.gif%3Fitemid%3D15828752"> 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+## 🌐 Vamos conectar?
+🔗 - [LinkedIn](https://linkedin.com/in/elcimar-maciel)
